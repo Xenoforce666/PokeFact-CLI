@@ -28,8 +28,8 @@ it fits your rice. it plays audio cries if you have `mpv`.
 just copy paste this. it creates a venv so it doesn't break your system python.
 
 ```
-git clone https://github.com/potatopakoda/pokefact.git &&
-cd pokefact && 
+git clone https://github.com/Xenoforce666/PokeFact-CLI.git &&
+cd PokeFact-CLI && 
 chmod +x install.sh &&
 ./install.sh
 ```
@@ -38,13 +38,13 @@ chmod +x install.sh &&
 get a random mon because you're bored:
 
 ```
-pokefact
+PokeFact-CLI
 ```
 
 look up specific stuff:
 
 ```
-pokefact -p gengar
+PokeFact-CLI -p gengar
 ```
 
 shiny mode + audio (loud):
@@ -84,11 +84,11 @@ for windows users, there's a .ps1 file. Steps to install :
 2. make sure you have git installed
 3. Run
 ```
-git clone https://github.com/potatopakoda/pokefact.git
+git clone https://github.com/Xenoforce666/PokeFact-CLI.git
 ```
 
 ```
-cd pokefact
+cd PokeFact-CLI
 ```
 
 ```
